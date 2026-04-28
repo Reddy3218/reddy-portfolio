@@ -12,12 +12,12 @@ const projects = [
     tags: ["React", "TypeScript", "Tailwind CSS"],
   },
   {
-    Icon: Globe,
-    iconColor: "text-secondary bg-secondary/15",
-    title: "Portfolio Website",
-    desc: "Responsive portfolio showcasing projects with SEO optimization, smooth navigation, and accessibility improvements.",
-    highlights: ["SEO Optimized", "Responsive", "Accessible"],
-    tags: ["HTML", "CSS", "JavaScript", "React", "Netlify"],
+  Icon: Globe,
+  iconColor: "text-secondary bg-secondary/15",
+  title: "Reddy Portfolio",   
+  desc: "My personal portfolio with latest projects and modern UI.",  
+  highlights: ["Fast", "Responsive", "Modern UI"], 
+  tags: ["React", "Tailwind", "JavaScript"],  
   },
   {
     Icon: Bot,
