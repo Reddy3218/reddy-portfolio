@@ -8,7 +8,7 @@ const items = [
     title: "B.Tech in Computer Science (AI)",
     org: "Parul University",
     score: "CGPA: 7.42/10  •  2022 – 2026",
-    current: true,
+    
   },
   {
     Icon: School,
