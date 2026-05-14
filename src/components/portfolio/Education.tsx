@@ -7,7 +7,7 @@ const items = [
     Icon: GraduationCap,
     title: "B.Tech in Computer Science (AI)",
     org: "Parul University",
-    score: "CGPA: 7.19/10  •  2022 – 2026",
+    score: "CGPA: 7.42/10  •  2022 – 2026",
     current: true,
   },
   {
